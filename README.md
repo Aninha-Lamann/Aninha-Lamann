@@ -126,6 +126,6 @@ $ ./current_objectives.sh
 
 *→﹐ ⛩ ﹒ Mesmo na noite mais escura, continue criando﹒⟢.*
 
-﹒⌗﹒🦇﹒౨ৎ˚₊‧
+﹒⌗﹒🥀﹒౨ৎ˚₊‧
 
 </div>
