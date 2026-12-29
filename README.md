@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="[./assets/banner.gif](https://pin.it/41D6DjxdU)" width="100%" alt="Aninha.exe - Dark red developer banner"/>
+<img src="[./assets5b4759200faa84c1121b725581c23b51.mp4)" width="100%" />
 
 # 🩸 ANINHA.exe
 
