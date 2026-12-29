@@ -1,155 +1,92 @@
- <div align="center">
 
-<img src="./assets/banner.gif"
-    width="100%"
-    alt="Aninha.exe"/>
+<div align="center">
 
-# 🩸 ANINHA.exe
+<img src="./assets/banner.gif" width="100%" alt="Aninha.exe"/>
 
-### `Software Developer | Future Software Engineer`
+# 🩸 Ana Carolina Lamann
 
-*「 O próprio egísmo de querer a paz causa gerras; <br>
-Assim nasce o ódio para proteger o amor - Uchiha Madara. 」*
+### `Desenvolvedora de Sistemas | Futura Engenheira de Software`
 
-![Profile Views](https://komarev.com/ghpvc/?username=Aninha-Lamann&color=8B0000&style=flat-square&label=PROFILE+VIEWS)
+*"O próprio egoísmo de querer a paz causa guerras;  
+assim nasce o ódio para proteger o amor."*
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aninha-Lamann)
+— Uchiha Madara
+
+[![GitHub](https://img.shields.io/badge/GitHub-0D0000?style=for-the-badge&logo=github&logoColor=FF3333)](https://github.com/Aninha-Lamann)
 
 </div>
 
 ---
 
-## 🩸 01. ABOUT ME
+## 🩸 Sobre mim
 
-```javascript
+```js
 const aninha = {
-    name: "Ana Carolina",
-    nickname: "Aninha",
-    role: "Software Development Student",
-    education: "Analysis and Systems Development",
-    goal: "Become a Software Engineer",
-    currentlyLearning: [
-        "Programming",
-        "Web Development",
-        "Database",
-        "Software Engineering"
-    ],
-    interests: [
-        "Technology",
-        "Anime",
-        "Games",
-        "Creative Projects"
-    ],
-    motto: "Never stop learning."
+  funcao: "Estudante de Desenvolvimento de Sistemas",
+  focos: ["Programação", "Desenvolvimento Web"],
+  interesses: ["Anime", "Tecnologia", "Projetos Criativos"],
+  objetivo: "Me tornar Engenheira de Software"
 };
-
-console.log("Welcome to my world!");
 ```
 
 ---
 
-## ⛩️ 02. TECH ARSENAL
+## ⚔️ Tecnologias
 
 <div align="center">
 
-### Languages & Development
-
-![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![C](https://img.shields.io/badge/C-171717?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![Java](https://img.shields.io/badge/Java-171717?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![HTML5](https://img.shields.io/badge/HTML5-171717?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-171717?style=for-the-badge&logo=css3&logoColor=1572B6)
-![PHP](https://img.shields.io/badge/PHP-171717?style=for-the-badge&logo=php&logoColor=777BB4)
-
-### Frameworks & Database
-
-![React Native](https://img.shields.io/badge/React_Native-171717?style=for-the-badge&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![MongoDB](https://img.shields.io/badge/MongoDB-171717?style=for-the-badge&logo=mongodb&logoColor=47A248)
-
-### Tools
-
-![VS Code](https://img.shields.io/badge/VS_Code-171717?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Git](https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=FFFFFF)
+<img src="https://cdn.simpleicons.org/javascript/FF3333" width="65" height="65" alt="JavaScript"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/java/FF3333" width="65" height="65" alt="Java"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/react/FF3333" width="65" height="65" alt="React Native"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/mysql/FF3333" width="65" height="65" alt="MySQL"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/php/FF3333" width="65" height="65" alt="PHP"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/c/FF3333" width="65" height="65" alt="C"/>
 
 </div>
 
 ---
 
-## ⚔️ 03. GITHUB STATISTICS
+## ☾ Ferramentas
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Aninha-Lamann&show_icons=true&theme=dark&bg_color=0D0D0D&title_color=CC0000&icon_color=8B0000&text_color=FFFFFF&border_color=8B0000&hide_border=false"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aninha-Lamann&layout=compact&theme=dark&bg_color=0D0D0D&title_color=CC0000&text_color=FFFFFF&border_color=8B0000"/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Aninha-Lamann&theme=dark&background=0D0D0D&ring=CC0000&fire=8B0000&currStreakLabel=CC0000&sideLabels=FFFFFF&border=8B0000"/>
+<img src="https://cdn.simpleicons.org/visualstudiocode/FF3333" width="65" height="65" alt="VS Code"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/git/FF3333" width="65" height="65" alt="Git"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/github/FF3333" width="65" height="65" alt="GitHub"/>
 
 </div>
 
 ---
 
-## 🗡️ 04. MY PROJECTS
-
-*Every project is another step in my evolution.*
-
-<div align="center">
-
-[![Repositories](https://img.shields.io/badge/All_My_Repositories-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aninha-Lamann?tab=repositories)
-
-</div>
-
-### 💻 Featured Projects
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| **[Project 01](LINK-DO-REPOSITORIO)** | [Descrição do projeto] | JavaScript |
-| **[Project 02](LINK-DO-REPOSITORIO)** | [Descrição do projeto] | React Native |
-| **[Project 03](LINK-DO-REPOSITORIO)** | [Descrição do projeto] | C / SQL |
-
----
-
-## 🩸 05. CURRENT MISSION
+## 🩸 Missões atuais
 
 ```text
-[ STATUS: IN PROGRESS ]
+[ STATUS: EM ANDAMENTO ]
 
-> Improving programming logic...
-> Developing new projects...
-> Learning software engineering...
-> Exploring new technologies...
-> Building my future...
+> Aprimorando minhas habilidades em programação...
+> Desenvolvendo novos projetos...
+> Aprendendo novas tecnologias...
+> Construindo meu futuro...
 
-[ MISSION: BECOME A SOFTWARE ENGINEER ]
+[ MISSÃO: ME TORNAR ENGENHEIRA DE SOFTWARE ]
 ```
 
 ---
 
-## 🦇 06. BEYOND THE CODE
-
-```text
-Interests:
-    ├── Anime & Manga
-    ├── Naruto Universe
-    ├── Uchiha Clan
-    ├── Games
-    ├── Technology
-    └── Creative Projects
-```
+## 🦇 Onde me encontrar
 
 <div align="center">
 
-<img src="./assets/decoration.gif" width="180" alt="Decorative anime animation"/>
-
-*"The strongest code is written through persistence."*
-
-### `火を絶やすな。`
-
-**NEVER LET THE FIRE DIE.**
-
-<img src="./assets/divider.gif" width="100%" alt="Animated red divider"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0000?style=for-the-badge&logo=linkedin&logoColor=FF3333)](https://www.linkedin.com/in/lamanncarolina/)
+[![Instagram](https://img.shields.io/badge/Instagram-0D0000?style=for-the-badge&logo=instagram&logoColor=FF3333)](https://www.instagram.com/a.lamann/)
+[![Email](https://img.shields.io/badge/Email-0D0000?style=for-the-badge&logo=gmail&logoColor=FF3333)](mailto:a.hotmail.com)
 
 </div>
 
@@ -157,10 +94,10 @@ Interests:
 
 <div align="center">
 
-### 🩸 END OF TRANSMISSION
+*"Mesmo na noite mais escura, continue criando."*
 
-`ANINHA.exe © 2026`
+### 🩸 MANTENHA A CHAMA ACESA 🩸
 
-**Made with code, coffee and determination.**
+`ANINHA-LAMANN © 2026`
 
 </div>
