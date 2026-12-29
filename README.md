@@ -1,6 +1,8 @@
  <div align="center">
 
-<img src="[./assets5b4759200faa84c1121b725581c23b51.mp4)" width="100%" />
+<img src="./assets/banner.gif"
+    width="100%"
+    alt="Aninha.exe"/>
 
 # 🩸 ANINHA.exe
 
