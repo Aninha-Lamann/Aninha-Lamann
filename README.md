@@ -127,5 +127,6 @@ $ ./current_objectives.sh
 *→﹐ ⛩ ﹒ Mesmo na noite mais escura, continue criando﹒⟢.*
 
 ﹒⌗﹒🥀﹒౨ৎ˚₊‧
+<img src="./assets/flowers" width="100%" alt="Aninha.exe"/>
 
 </div>
